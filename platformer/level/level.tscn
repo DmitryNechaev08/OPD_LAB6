@@ -1437,7 +1437,7 @@ position = Vector2(-476, -24)
 [node name="T1" type="Sprite2D" parent="Trees" unique_id=1078294363]
 z_index = 1
 material = ExtResource("18")
-position = Vector2(587, 586)
+position = Vector2(431, 586)
 texture = ExtResource("14")
 
 [node name="T4" type="Sprite2D" parent="Trees" unique_id=229349197]

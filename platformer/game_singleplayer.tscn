@@ -10,16 +10,13 @@ process_mode = 3
 script = ExtResource("2")
 
 [node name="Level" parent="." unique_id=1203629054 instance=ExtResource("3")]
-visible = false
 
 [node name="Player" parent="Level" unique_id=1472904435 instance=ExtResource("4")]
 position = Vector2(90, 546)
 
 [node name="InterfaceLayer" type="CanvasLayer" parent="." unique_id=1344868060]
 layer = 100
-visible = false
 
 [node name="PauseMenu" parent="InterfaceLayer" unique_id=118419421 instance=ExtResource("4_x6l06")]
-visible = false
 
 [connection signal="coin_collected" from="Level/Player" to="InterfaceLayer/PauseMenu" method="_on_coin_collected"]
